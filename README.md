@@ -1,3 +1,5 @@
+# NGUYỄN PHƯỚC TÀI 23110306
+
 # CRUD Express + Sequelize + MySQL
 
 Project mẫu triển khai CRUD sử dụng Node.js, Express, Sequelize và MySQL.
